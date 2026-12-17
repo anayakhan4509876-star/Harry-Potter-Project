@@ -143,18 +143,16 @@ body {
 
 /* Hero Section */
 .hero {
-    position: relative;
-    min-height: calc(100vh - 120px);
-    display: flex;
-    justify-content: center;
     align-items: center;
     text-align: center;
     background: radial-gradient(ellipse at center, rgba(16, 26, 47, 0.6) 0%, rgba(3, 5, 12, 0.95) 100%),
         url("https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?q=80&w=2070&auto=format&fit=crop") center/cover no-repeat;
 }
 
+
 .hero-content {
-    max-width: 750px;
+    max-width: 1200px;
+    margin:0;
     padding: 20px;
     z-index: 2;
 }
@@ -396,3 +394,19 @@ nav ul {
     display: block;
 }
 
+.video-hero {
+  width: 100%;
+  padding: 40px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.video-hero .bg-video {
+  display: block;
+  width: 80%;
+  max-width: 900px;
+  height: auto;
+  margin: 0 auto;
+}
