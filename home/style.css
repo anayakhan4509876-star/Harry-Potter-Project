@@ -361,7 +361,7 @@ nav ul {
     justify-content: center;
     align-items: center;
     gap: 30px;
-
+    flex-wrap:wrap;
     z-index: 1000;
 }
 
@@ -652,4 +652,8 @@ nav ul {
 
 .change-language i {
     margin-right: 5px;
+}
+img{
+    max-width:100%;
+    height:auto;
 }
